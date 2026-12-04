@@ -1,0 +1,8 @@
+2026-12-04 09:00:01 192.168.1.10 login successful user=student
+2026-12-04 09:02:12 192.168.1.22 login failed user=admin
+2026-12-04 09:02:18 192.168.1.22 login failed user=admin
+2026-12-04 09:02:24 192.168.1.22 login failed user=admin
+2026-12-04 09:05:44 10.0.0.8 login successful user=demo
+2026-12-04 09:07:00 172.16.0.4 access denied user=test
+2026-12-04 09:07:04 172.16.0.4 access denied user=test
+2026-12-04 09:07:08 172.16.0.4 access denied user=test
