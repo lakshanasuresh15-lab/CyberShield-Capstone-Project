@@ -306,3 +306,125 @@ footer {
         font-size: 32px;
     }
 }
+/* CyberShield Cartoon Hero */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 30px;
+  padding: 35px;
+  margin: 25px 0;
+  border: 1px solid #00d9ff;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #07152f, #102b53, #07152f);
+  box-shadow: 0 0 25px rgba(0, 217, 255, 0.15);
+  overflow: hidden;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  color: #ffffff;
+  margin: 15px 0;
+}
+
+.hero-text h1 span {
+  color: #00e5ff;
+}
+
+.hero-text h2 {
+  color: #8be9ff;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  color: #c8ddf8;
+  line-height: 1.7;
+}
+
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.hero-badges span {
+  padding: 10px 15px;
+  border: 1px solid #00cfff;
+  border-radius: 20px;
+  background: #102a49;
+  color: #9af4ff;
+  font-size: 13px;
+}
+
+.cartoon-zone {
+  position: relative;
+  min-height: 260px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  border-radius: 20px;
+  background: radial-gradient(circle, #164a83, #07152f 70%);
+}
+
+.cartoon-girl {
+  font-size: 110px;
+  filter: drop-shadow(0 0 15px #00d9ff);
+  animation: floatGirl 3s ease-in-out infinite;
+}
+
+.cartoon-robot {
+  font-size: 85px;
+  filter: drop-shadow(0 0 15px #00d9ff);
+  animation: floatRobot 2.5s ease-in-out infinite;
+}
+
+.cartoon-shield {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 45px;
+  filter: drop-shadow(0 0 12px #00e5ff);
+}
+
+.cartoon-caption {
+  position: absolute;
+  bottom: 15px;
+  color: #00e5ff;
+  font-weight: bold;
+}
+
+@keyframes floatGirl {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes floatRobot {
+  0%, 100% { transform: translateY(-5px); }
+  50% { transform: translateY(10px); }
+}
+
+@media (max-width: 700px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .hero-text h1 {
+    font-size: 30px;
+  }
+
+  .cartoon-zone {
+    min-height: 220px;
+  }
+
+  .cartoon-girl {
+    font-size: 85px;
+  }
+
+  .cartoon-robot {
+    font-size: 65px;
+  }
+}
